@@ -1,0 +1,3 @@
+# Mark image files so they are excluded from language statistics
+# and handled efficiently by Git's partial clone (--filter=blob:none)
+*.png binary linguist-vendored

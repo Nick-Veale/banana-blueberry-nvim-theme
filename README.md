@@ -5,6 +5,8 @@ A dark Neovim colorscheme with a deep purple background and vibrant colors. Port
 ![Neovim](https://img.shields.io/badge/Neovim-0.9%2B-blueviolet?logo=neovim&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+![Banana Blueberry Screenshot](banana-blueberry-image.png)
+
 ## Features
 
 - Deep purple-black background with carefully chosen contrast
