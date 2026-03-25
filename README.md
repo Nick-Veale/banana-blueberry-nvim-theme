@@ -38,13 +38,14 @@ A dark Neovim colorscheme with a deep purple background and vibrant colors. Port
 ### [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 ```lua
-{
-  "Nick-Veale/banana-blueberry.nvim",
-  lazy = false,
-  priority = 1000,
-  config = function()
-    vim.cmd.colorscheme("banana-blueberry")
-  end,
+{ 
+    "Nick-Veale/banana-blueberry-nvim-theme",
+    name = "banana-blueberry",
+    lazy = false,
+    priority = 1000,
+    config = function()
+        vim.cmd.colorscheme("banana-blueberry")
+    end
 }
 ```
 
@@ -52,7 +53,7 @@ A dark Neovim colorscheme with a deep purple background and vibrant colors. Port
 
 ```lua
 use {
-  "Nick-Veale/banana-blueberry.nvim",
+  "Nick-Veale/banana-blueberry-nvim-theme",
   config = function()
     vim.cmd.colorscheme("banana-blueberry")
   end,
@@ -64,8 +65,8 @@ use {
 Clone the repository into your Neovim packages directory:
 
 ```bash
-git clone https://github.com/Nick-Veale/banana-blueberry.nvim \
-  ~/.local/share/nvim/site/pack/plugins/start/banana-blueberry.nvim
+git clone https://github.com/Nick-Veale/banana-blueberry-nvim-theme \
+  ~/.local/share/nvim/site/pack/plugins/start/banana-blueberry-nvim-theme
 ```
 
 Then add to your `init.lua`:
